@@ -7,11 +7,9 @@ fn main() {
     let parsed_input: Vec<u16> = input.lines().map(|x| x.parse::<u16>().expect("Invalid value")).collect();
 
     let mut result: u32 = find_nth_most_frequent(&parsed_input, 1) as u32;
-    println!("{}", result);
 
     for i in 2..4 {
         let val = find_nth_most_frequent(&parsed_input, i) as u32;
-        println!("{}", val);
         result *= val;
     }
 
